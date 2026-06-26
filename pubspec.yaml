@@ -1,0 +1,49 @@
+name: smart_bracelet
+description: Smart Bracelet Flutter Application for AI-powered proximity alerts
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  csv: ^6.0.0
+  path_provider: ^2.1.4
+  file_picker: ^8.1.2
+  share_plus: ^10.0.2
+
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.3
+  permission_handler: ^11.3.1
+  flutter_blue_plus: ^1.35.2
+
+  geolocator: ^12.0.0
+  sensors_plus: ^6.0.1
+
+  tflite_flutter: ^0.11.0
+
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+
+  go_router: ^14.2.7
+  audioplayers: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/model_lookup.json
+    - assets/sounds/alarm.mp3
+    - assets/models/attention_model.tflite
+    - assets/models/optimal_vibration_level.tflite
